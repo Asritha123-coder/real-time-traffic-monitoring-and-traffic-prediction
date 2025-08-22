@@ -1,0 +1,86 @@
+[
+    {
+        "predict_hour": 0,
+        "congestion_level": "Light",
+        "capacity_utilization_percent": 86.2,
+        "confidence": 0.487917,
+        "total_vehicles": 28,
+        "compositions": {
+            "car": 24,
+            "bike": 0,
+            "truck": 3,
+            "bus": 1,
+            "auto": 0
+        }
+    },
+    {
+        "predict_hour": 1,
+        "congestion_level": "Light",
+        "capacity_utilization_percent": 100,
+        "confidence": 0.487917,
+        "total_vehicles": 37,
+        "compositions": {
+            "car": 32,
+            "bike": 0,
+            "truck": 4,
+            "bus": 1,
+            "auto": 0
+        }
+    },
+    {
+        "predict_hour": 2,
+        "congestion_level": "Very Light",
+        "capacity_utilization_percent": 43.8,
+        "confidence": 0.555666,
+        "total_vehicles": 14,
+        "compositions": {
+            "car": 12,
+            "bike": 0,
+            "truck": 1,
+            "bus": 0,
+            "auto": 0
+        }
+    },
+    {
+        "predict_hour": 3,
+        "congestion_level": "Light",
+        "capacity_utilization_percent": 100,
+        "confidence": 0.487917,
+        "total_vehicles": 49,
+        "compositions": {
+            "car": 42,
+            "bike": 0,
+            "truck": 5,
+            "bus": 1,
+            "auto": 0
+        }
+    },
+    {
+        "predict_hour": 4,
+        "congestion_level": "Very Light",
+        "capacity_utilization_percent": 62.7,
+        "confidence": 0.535666,
+        "total_vehicles": 20,
+        "compositions": {
+            "car": 17,
+            "bike": 0,
+            "truck": 2,
+            "bus": 0,
+            "auto": 0
+        }
+    },
+    {
+        "predict_hour": 5,
+        "congestion_level": "Light",
+        "capacity_utilization_percent": 100,
+        "confidence": 0.487917,
+        "total_vehicles": 33,
+        "compositions": {
+            "car": 28,
+            "bike": 0,
+            "truck": 3,
+            "bus": 1,
+            "auto": 0
+        }
+    }
+]
