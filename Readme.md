@@ -34,12 +34,13 @@ Urban Grid Watch is a system for real-time traffic monitoring, congestion predic
 ## Setup & Usage
 1. **Install dependencies**
    - Python 3.8+
-   - Required packages: see `requirements.txt` (if available)
+   - Required packages to install : pip install mysql-connector-python scikit-learn joblib numpy pandas opencv-python ultralytics
 2. **Set up MySQL database connection**
    - Install MySQL Workbench and set up your database.
    - Create the required database and tables as per your application needs.
    - Update your backend configuration with your MySQL connection details (host, user, password, database).
    - Test the connection in MySQL Workbench before running the backend server.
+   - If any error occurs ,drop the database and run it again.
 3. **Run backend server**
    ```bash
    python backend_server.py
